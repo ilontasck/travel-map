@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">Personal travel tracker</p>
+        <h1>Travel Map</h1>
+        <p>Add cities you have visited or want to visit. The app saves places in your browser and keeps them on the map.</p>
+      </div>
+      <button id="clear-map" class="secondary-button" type="button">Clear map</button>
+    </section>
+
+    <form id="city-form" class="controls">
+      <label class="sr-only" for="city-input">City name</label>
+      <input id="city-input" name="city" type="text" placeholder="Type a city, e.g. Berlin" autocomplete="off" required>
+      <button id="add-city" type="submit">Add city</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section class="map-layout">
+      <div id="map" aria-label="Map with saved travel places"></div>
+      <aside class="places-panel">
+        <h2>Saved places</h2>
+        <ul id="places-list"></ul>
+      </aside>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
